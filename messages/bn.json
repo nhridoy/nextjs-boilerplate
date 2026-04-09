@@ -1,0 +1,28 @@
+{
+  "common": {
+    "theme": "থিম",
+    "language": "ভাষা",
+    "light": "লাইট",
+    "dark": "ডার্ক",
+    "system": "সিস্টেম"
+  },
+  "home": {
+    "badge": "স্টার্টার টেমপ্লেট",
+    "title": "বহুভাষিক এবং থিম সমর্থিত অ্যাপ আরও দ্রুত তৈরি করুন।",
+    "description": "এই স্টার্টারে locale-aware routing, light এবং dark theme, এবং Base UI ভিত্তিক reusable component আগে থেকেই কনফিগার করা আছে।",
+    "primaryAction": "কম্পোনেন্ট দেখুন",
+    "secondaryAction": "ডকুমেন্টেশন পড়ুন",
+    "featureI18nTitle": "আন্তর্জাতিকীকরণ",
+    "featureI18nDescription": "next-intl দিয়ে locale routing এবং typed message আগেই কনফিগার করা আছে।",
+    "featureThemeTitle": "থিম সিস্টেম",
+    "featureThemeDescription": "next-themes এবং design token এর মাধ্যমে light, dark, এবং system mode সমর্থিত।",
+    "featureUiTitle": "UI ভিত্তি",
+    "featureUiDescription": "Base UI primitive এর উপর নির্মিত composable component সেট, যেখানে accessibility-first default অনুসরণ করা হয়েছে।",
+    "showcaseBadge": "Shadcn কম্পোনেন্ট",
+    "showcaseTitle": "বিস্তৃত স্টার্টার বয়লারপ্লেট",
+    "showcaseDescription": "Dialog, sheet, dropdown, tabs, tooltip, avatar, alert, এবং skeleton কম্পোনেন্ট এখন এই স্টার্টারে একসাথে যুক্ত আছে।",
+    "menuTrigger": "মেনু",
+    "dialogTrigger": "ডায়ালগ",
+    "sheetTrigger": "শিট খুলুন"
+  }
+}

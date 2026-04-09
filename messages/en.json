@@ -1,0 +1,28 @@
+{
+  "common": {
+    "theme": "Theme",
+    "language": "Language",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "home": {
+    "badge": "Starter Template",
+    "title": "Build multilingual apps with themed UI, faster.",
+    "description": "This starter includes locale-aware routing, light and dark theming, and Base UI powered components ready for product development.",
+    "primaryAction": "Explore components",
+    "secondaryAction": "Read documentation",
+    "featureI18nTitle": "Internationalization",
+    "featureI18nDescription": "Locale routing and typed messages are pre-configured with next-intl.",
+    "featureThemeTitle": "Theme System",
+    "featureThemeDescription": "Light, dark, and system modes are wired through next-themes and design tokens.",
+    "featureUiTitle": "UI Foundation",
+    "featureUiDescription": "Composable Base UI primitives with consistent styles and accessibility-first defaults.",
+    "showcaseBadge": "Shadcn Components",
+    "showcaseTitle": "Extended starter boilerplate",
+    "showcaseDescription": "Pre-built dialog, sheet, dropdown, tabs, tooltip, avatar, alert, and skeleton components are now wired into this starter.",
+    "menuTrigger": "Menu",
+    "dialogTrigger": "Dialog",
+    "sheetTrigger": "Open Sheet"
+  }
+}
